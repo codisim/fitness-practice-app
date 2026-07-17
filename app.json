@@ -12,7 +12,9 @@
         {
           "origin": "https://n"
         }
-      ]
+      ],
+      "@clerk/expo",
+      "expo-secure-store"
     ],
     "name": "fit-app",
     "slug": "fit-app"
